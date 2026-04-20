@@ -56,7 +56,7 @@ Partagez vos critiques de films, découvrez celles des autres, et likez vos pré
 
 **Version 1.0** | ✅ Prêt à l'emploi
 - [ ] Permissions d'écriture sur les dossiers
-- [ ] Teste connexion avec admin@revieweo.local
+- [ ] Teste connexion avec admin@example.com
 - [ ] Teste création de critique (compte critique)
 - [ ] Teste système de like
 
